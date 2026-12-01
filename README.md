@@ -1,4 +1,4 @@
-# UNT Smart Parking & Navigation — v2.0 (complete build)
+# UNT Smart Parking & Navigation — v2.3
 
 A mobile app that helps UNT students find a parking lot their pass allows, see how full it is and will be, get
 turn-by-turn directions there, and walk to class. React Native (Expo SDK 57) app + Python FastAPI backend + a
