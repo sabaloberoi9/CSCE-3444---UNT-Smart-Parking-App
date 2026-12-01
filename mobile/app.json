@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "UNT Parking",
+    "slug": "unt-parking",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Your location shows you on the campus map, finds parking near you and gives turn-by-turn directions. It is not stored as a history."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your location shows you on the campus map, finds parking near you and gives turn-by-turn directions. It is not stored as a history."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}

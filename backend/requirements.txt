@@ -1,0 +1,15 @@
+# Lower bound = oldest version the code was written for; upper bound = next major version, which has not
+# been tested. Last verified together on Python 3.13: fastapi 0.141, uvicorn 0.54, pydantic 2.13,
+# PyJWT 2.15, numpy 2.5, pandas 3.0, scikit-learn 1.9, joblib 1.6, httpx 0.28, pytest 9.1.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+pydantic>=2.7,<3
+PyJWT>=2.8,<3
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+joblib>=1.4,<2
+certifi>=2024.2
+httpx>=0.27,<1
+# testing
+pytest>=8,<10
